@@ -2,10 +2,14 @@
 
 Seç, seç! is a free Blender add-on for selecting rig controllers by hierarchy or custom rules. Its optional controller zoom makes crowded rigs easier to work with.
 
+## Blender compatibility
+
+Tested and expected to work with Blender 3.5 – 5.3
+
 ## Install
 
 1. Open **Releases** and download the `sec_sec_v*.zip` add-on under **Assets**.
-2. In Blender, open **Edit → Preferences → Add-ons**. Choose **Install from Disk** from the top-right menu, select the ZIP, and enable **Seç, seç!**.
+2. In Blender, open **Edit → Preferences → Add-ons**. Choose **Install from Disk** from the top-right menu (or **Install…** in older versions), select the ZIP, and enable **Seç, seç!**.
 3. Enter Pose Mode and open **Seç, seç!** in the 3D Viewport sidebar (`N`).
 
 ## Quick start
